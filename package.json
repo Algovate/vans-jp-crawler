@@ -1,0 +1,17 @@
+{
+  "name": "vans-jp-crawler",
+  "version": "1.0.0",
+  "description": "Vans Japan (vans.co.jp) product crawler with incremental monitoring",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "crawl": "node src/index.js crawl",
+    "crawl:full": "node src/index.js crawl --full",
+    "crawl:category": "node src/index.js crawl --category",
+    "diff": "node src/index.js diff",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Crawled data
+data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.*
+
+# Coverage / Testing
+coverage/
+.nyc_output/
